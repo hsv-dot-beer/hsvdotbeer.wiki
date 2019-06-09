@@ -19,7 +19,7 @@ email      | string | No       | The user's email address.
 
 *Note:*
 
-- Not Authorization Protected
+- Only admins can create users via the API for now.
 
 **Response**:
 
@@ -51,7 +51,7 @@ Parameters:
 
 *Note:*
 
-- **[Authorization Protected](authentication.md)**
+- **Protected by auth**
 
 **Response**:
 
@@ -88,7 +88,7 @@ email      | string | The user's email address.
 *Note:*
 
 - All parameters are optional
-- **[Authorization Protected](authentication.md)**
+- **Authorization Protected**
 
 **Response**:
 
