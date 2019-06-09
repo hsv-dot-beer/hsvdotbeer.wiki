@@ -31,6 +31,9 @@ tap_list_provider | string | No       | Who provides the venue's digital tap lis
 - `"untappd"` (Untappd)
 - `""` (Unknown)
 - `"nook_html"` (The Nook in Huntsville has its own static HTML tap list that requires scraping)
+- `"test"` (only used for testing purposes)
+- `"stemandstein"` (The Stem and Stein in Madison has its own Static HTML tap list)
+- `"taplist.io"` (https://taplist.io)
 
 ## Filtering
 
@@ -39,7 +42,6 @@ You can look up venues by the following fields:
 - `name` (Venue name)
 - `taps__beer__name` (Beer name)
 - `taps__beer__style__name` (what specific style, e.g. American IPA)
-- `taps__beer__style__category__name` (what style categor, e.g. IPA)
 
 You can also attach specific lookups to narrow/widen your search:
 
