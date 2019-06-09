@@ -36,13 +36,13 @@ To make your own, you need to:
    2. Create a migration for that new field.
    3. For beer fields, add that field to the `unique_fields` local variable in
       the `get_beer()` method of the base class.
-   4. For manufacturer fields, either implement a spacial case as in the
+   4. For manufacturer fields, either implement a special case as in the
       `if untappd_url` block of the `get_manufacturer()` method or (preferably)
-      refactor the method to use the similar `unique_fields` logic as `get_beer()`
+      refactor the method to use the similar `unique_fields` logic as in `get_beer()`
       and then update these docs accordingly.
 10. Create a management command to parse all venues for your provider:
    1. Create a file called `parse<myprovider>.py` in `tap_list_providers/management/commands/`.
-   2. Copy and paste the logic from one of the other files and change the
+   2. Copy and paste the logic from one of the other files in that directory and change the
       references to refer to your code.
 11. Save example data in `tap_list_providers/example_data`. This should be the
     same data you would get from making the HTTP call to get your data. This
