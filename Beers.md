@@ -10,7 +10,7 @@ You can look up beers by the following fields:
 - `manufacturer__name` (who makes the beer)
 - `taps__venue__name` (what venue/venues has/have it on tap)
 - `style__name` (what specific style, e.g. American IPA)
-- `style__category__name` (what style categor, e.g. IPA)
+- `search` (search name, manufacturer, and style)
 
 You can also attach specific lookups to narrow/widen your search:
 
