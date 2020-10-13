@@ -71,3 +71,27 @@ You can also attach specific lookups to narrow/widen your search:
 To do the filtering, simply GET
 `/venues/?name__icontains=das+stahl&taps__beer__name__icontains=monkey`
 
+## Information we need to talk to various APIs
+
+### Untappd
+
+For Untappd, the process is relatively straightforward:
+
+1. Get one of the venue admins on Untappd to go to the customize menus section of the venue admin page.
+2. Have them go to the website tab, and copy the embed code.
+3. Have them email that to us.  Untappd has some instructions here: https://help.business.untappd.com/support/solutions/articles/16000041467-website-embed-adding-menus-to-your-website
+4. If they have the menu embedded on their website, go to that list and open the Chrome dev tools. Inside each section or tab of the menu, there will be a `div` with `class="section-heading"` or `class="section-name"` (preferred). The value of the text within that `div` is how we choose which sections we want to keep. For example, Yellowhammer's cocktail menu isn't beer, so we don't show it. Those are the categories we'll need to save.
+5. The URL in the embed code will point to `https://business.untappd.com/locations/<location>/themes/<theme>/js`. Both `<location>` and `<theme>` are integers. Those values go into the database fields for `Untappd location` and `Untappd theme`, respectively.
+
+### DigitalPour
+
+### TapHunter
+
+### Taplist.io
+
+### Beermenus.com
+1. Find the location on beermenus.com, e.g. https://www.beermenus.com/places/64594-bad-daddy-s-burger-bar-huntsville
+2. Copy the ID and slug (everything after the last slash) from the URL.
+3. That goes into the `Beermenus slug` field in the database.
+4. On the beer list, look at the headings you want to keep. Right-click on the titles of each list you want to keep and choose `Inspect`.
+5. Right above the highlighted `<lh>` element will be a `<ul>`. The `id` value is what we want to keep. For example, Bad Daddy's "ON TAP" heading has an id of `on_tap`.  Those values go into the `Beermenus categories` field in the DB (comma-separated list)
