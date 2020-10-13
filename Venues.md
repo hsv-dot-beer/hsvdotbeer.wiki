@@ -86,6 +86,10 @@ For Untappd, the process is relatively straightforward:
 ### DigitalPour
 
 ### TapHunter
+1. Find the venue from [TapHunter's website](https://www.taphunter.com/search/?type=locations&near=Madison%2C%20Alabama)
+2. Open that page.
+3. Copy the ID (integer at the end of the URL)
+4. That goes into the `TapHunter Location` field in the DB.
 
 ### Taplist.io
 1. Ask the venue owner to create an additional display.
