@@ -88,6 +88,9 @@ For Untappd, the process is relatively straightforward:
 ### TapHunter
 
 ### Taplist.io
+1. Ask the venue owner to create an additional display.
+2. Have them send the display ID and access code for that display (the same info they would use to set up a fire TV)
+3. Those fields go directly in the database as such.
 
 ### Beermenus.com
 1. Find the location on beermenus.com, e.g. https://www.beermenus.com/places/64594-bad-daddy-s-burger-bar-huntsville
