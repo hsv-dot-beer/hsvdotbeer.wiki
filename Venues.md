@@ -84,6 +84,11 @@ For Untappd, the process is relatively straightforward:
 5. The URL in the embed code will point to `https://business.untappd.com/locations/<location>/themes/<theme>/js`. Both `<location>` and `<theme>` are integers. Those values go into the database fields for `Untappd location` and `Untappd theme`, respectively.
 
 ### DigitalPour
+1. Get the API key from one of the HSV.beer maintainers.
+2. Retrieve `https://mobile.digitalpour.com/DashboardServer/v4/MobileApp/StoreLocations?ApiKey=<api key>`
+3. Parse the JSON (list of locations) and find the location you need.
+4. The `CompanyId` is the `DigitalPour Venue ID`.
+5. The `LocationId` is the `DigitalPour Location ID`.
 
 ### TapHunter
 1. Find the venue from [TapHunter's website](https://www.taphunter.com/search/?type=locations&near=Madison%2C%20Alabama)
