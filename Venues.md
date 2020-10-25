@@ -98,8 +98,10 @@ For Untappd, the process is relatively straightforward:
 
 ### Taplist.io
 1. Ask the venue owner to create an additional display.
-2. Have them send the display ID and access code for that display (the same info they would use to set up a fire TV)
-3. Those fields go directly in the database as such.
+2. Open Chrome to https://display.taplist.io/display. Send the six-digit code to the venue owner and have them enter it at https://taplist.io/activate. Wait for your page to refresh while they enter the page.
+3. Open the chrome dev tools.
+2. Find an XHR request for `https://api.taplist.io/api/v1/displays/xxxx?r=commanded`, where `xxxx` is an integer. That value is the taplist.io display ID. 
+3. Click the padlock in the address bar, then click Cookies. Expand taplist.io, then cookies, then find `taplist_access_code`. Click on that and copy the `Content`. That goes in the database as taplist.io access code. 
 
 ### Beermenus.com
 1. Find the location on beermenus.com, e.g. https://www.beermenus.com/places/64594-bad-daddy-s-burger-bar-huntsville
