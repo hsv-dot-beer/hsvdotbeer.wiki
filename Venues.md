@@ -77,11 +77,9 @@ To do the filtering, simply GET
 
 For Untappd, the process is relatively straightforward:
 
-1. Get one of the venue admins on Untappd to go to the customize menus section of the venue admin page.
-2. Have them go to the website tab, and copy the embed code.
-3. Have them email that to us.  Untappd has some instructions here: https://help.business.untappd.com/support/solutions/articles/16000041467-website-embed-adding-menus-to-your-website
-4. If they have the menu embedded on their website, go to that list and open the Chrome dev tools. Inside each section or tab of the menu, there will be a `div` with `class="section-heading"` or `class="section-name"` (preferred). The value of the text within that `div` is how we choose which sections we want to keep. For example, Yellowhammer's cocktail menu isn't beer, so we don't show it. Those are the categories we'll need to save.
-5. The URL in the embed code will point to `https://business.untappd.com/locations/<location>/themes/<theme>/js`. Both `<location>` and `<theme>` are integers. Those values go into the database fields for `Untappd location` and `Untappd theme`, respectively.
+1. Have them follow the instructions here: https://help.untappd.com/hc/en-us/articles/360034332011-Website-Embed-Adding-Menus-to-your-Website
+2. Have them send you the `WordPress Shortcode`. It will be of the form `[untappd-menu location=12345 theme=678901]`.
+3. The `location` and `theme` values (e.g. 12345 and 678901 from the example above) go into the database fields for `Untappd location` and `Untappd theme`, respectively.
 
 ### DigitalPour
 1. Get the API key from one of the HSV.beer maintainers.
